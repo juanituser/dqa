@@ -6,3 +6,5 @@ numpy
 shapely
 matplotlib
 scipy
+plotly
+nbformat
